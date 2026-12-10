@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "versionName": "1.0",
+  "minAppVersionCode": 9,
+  "url": "https://github.com/ItsBirykolka/dz-agent-model/releases/download/v1/agent-v1.zip",
+  "sizeBytes": 19875929,
+  "sha256": "e527da48e5bd2479810b96418053b74fee15cc8a590def3bd10bb23a90dc1714",
+  "changelog": "Первая версия умного агента"
+}
